@@ -1,0 +1,19 @@
+{
+  "name": "BRAINOS - Cognitive Performance System",
+  "short_name": "BRAINOS",
+  "description": "Ultimate cognitive performance training system with neuroplasticity tracking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#0891b2",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
